@@ -1,0 +1,27 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.zip
+.vs/
+dist/
+build/
+coverage/
+
+# Local secrets, dependencies, caches and generated output
+.env*
+!.env.example
+node_modules/
+vendor/
+.next/
+dist/
+build/
+.venv/
+__pycache__/
+*.log
+*.sqlite
+*.db
+.vs/
+bin/
+obj/
+
